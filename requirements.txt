@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
+opencv-python-headless
+numpy
+Pillow
+pyzbar
+paddleocr
+paddlepaddle
+easyocr
+pytesseract
+pydantic-settings
